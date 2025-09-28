@@ -1,0 +1,29 @@
+[2025-04-01 15:10:05] IP: 192.168.1.50 | Data: root:hunter2
+[2025-04-01 15:10:07] IP: 192.168.1.150 | Data: [Modified Data] root:pass123! (Possible MITM)
+[2025-04-01 12:10:05] IP: 192.168.1.10 | Data: admin:admin123
+[2025-04-01 12:11:14] IP: 185.220.101.9 | Data: root:qwerty
+[2025-04-01 12:13:27] IP: 203.0.113.45 | Data: sql_injection: ' OR 1=1 --
+[2025-04-01 12:15:39] IP: 185.220.101.9 | Data: brute_force: admin:password1
+[2025-04-01 12:16:45] IP: 192.168.1.50 | Data: MITM: altered credentials root:pass321
+[2025-04-01 12:18:22] IP: 195.54.160.149 | Data: XSS_attempt: <script>alert('Hacked')</script>
+[2025-04-01 12:20:17] IP: 203.0.113.45 | Data: root:letmein
+[2025-04-01 12:21:30] IP: 192.168.1.100 | Data: replay_attack: admin:admin123
+[2025-04-01 12:25:42] IP: 45.33.20.25 | Data: botnet: automated login attempt
+[2025-04-01 12:30:05] IP: 138.197.154.49 | Data: remote_exploit: CVE-2024-XXXX
+...
+[2025-04-01 14:45:15] IP: 203.0.113.200 | Data: credential_stuffing: user1:pass123, user2:welcome1
+[2025-04-01 14:50:30] IP: 141.98.10.250 | Data: brute_force: admin:letmein
+...
+[2025-04-01 15:45:55] IP: 216.58.200.100 | Data: MITM: replay attack detected
+[2025-04-01 15:48:12] IP: 64.233.160.1 | Data: botnet: distributed attack from multiple IPs
+[2025-04-08 21:28:18] IP: 127.0.0.1 | Location: Unknown, Unknown | Data: admin:123456
+[2025-04-08 21:28:19] IP: 127.0.0.1 | Location: Unknown, Unknown | Data: admin:password
+[2025-07-04 10:54:13] IP: 127.0.0.1 | Location: Unknown | Data: admin:123456
+[2025-07-04 10:54:14] IP: 127.0.0.1 | Location: Unknown | Data: admin:password
+[2025-07-04 10:54:15] IP: 127.0.0.1 | Location: Unknown | Data: admin:admin
+[2025-07-04 10:54:16] IP: 127.0.0.1 | Location: Unknown | Data: admin:letmein
+[2025-07-04 10:54:17] IP: 127.0.0.1 | Location: Unknown | Data: admin:password123
+[2025-07-04 10:54:18] IP: 127.0.0.1 | Location: Unknown | Data: admin:qwerty
+[2025-07-04 10:54:19] IP: 127.0.0.1 | Location: Unknown | Data: admin:welcome
+[2025-07-04 10:54:20] IP: 127.0.0.1 | Location: Unknown | Data: admin:aravind
+[2025-07-04 10:54:21] IP: 127.0.0.1 | Location: Unknown | Data: admin:Dharun
